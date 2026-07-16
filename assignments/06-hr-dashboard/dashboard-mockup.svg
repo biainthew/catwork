@@ -1,0 +1,113 @@
+<svg width="1040" height="700" viewBox="0 0 1040 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .t   { font-family: 'Noto Sans KR', sans-serif; }
+    .b   { font-family: 'Noto Sans KR', sans-serif; font-weight: 700; }
+    .m   { font-family: 'Noto Sans KR', sans-serif; font-weight: 500; }
+  </style>
+
+  <!-- page background -->
+  <rect x="0" y="0" width="1040" height="700" fill="#F4EFE8"/>
+
+  <!-- ===== header ===== -->
+  <text x="40" y="48" class="b" font-size="26" fill="#1F1B16">냥냥상사 인사 현황 대시보드</text>
+  <text x="40" y="74" class="t" font-size="14" fill="#8A8275">직원 근무 현황 · 부서 분포 · 검색을 한 화면에서</text>
+
+  <!-- ===== A. summary cards ===== -->
+  <!-- 총원 -->
+  <rect x="40" y="100" width="225" height="110" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <circle cx="237" cy="128" r="5" fill="#1F1B16"/>
+  <text x="60" y="133" class="m" font-size="13" fill="#8A8275">총원</text>
+  <text x="60" y="182" class="b" font-size="36" fill="#1F1B16">4<tspan class="m" font-size="15" fill="#A39B8D" dx="4">명</tspan></text>
+
+  <!-- 근무중 -->
+  <rect x="285" y="100" width="225" height="110" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <circle cx="482" cy="128" r="5" fill="#2E7D3E"/>
+  <text x="305" y="133" class="m" font-size="13" fill="#8A8275">근무중</text>
+  <text x="305" y="182" class="b" font-size="36" fill="#1F1B16">2<tspan class="m" font-size="15" fill="#A39B8D" dx="4">명</tspan></text>
+
+  <!-- 낮잠중 -->
+  <rect x="530" y="100" width="225" height="110" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <circle cx="727" cy="128" r="5" fill="#6B4FBB"/>
+  <text x="550" y="133" class="m" font-size="13" fill="#8A8275">낮잠중</text>
+  <text x="550" y="182" class="b" font-size="36" fill="#1F1B16">1<tspan class="m" font-size="15" fill="#A39B8D" dx="4">명</tspan></text>
+
+  <!-- 외근중 -->
+  <rect x="775" y="100" width="225" height="110" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <circle cx="972" cy="128" r="5" fill="#B26A00"/>
+  <text x="795" y="133" class="m" font-size="13" fill="#8A8275">외근중</text>
+  <text x="795" y="182" class="b" font-size="36" fill="#1F1B16">1<tspan class="m" font-size="15" fill="#A39B8D" dx="4">명</tspan></text>
+
+  <!-- ===== B. department breakdown ===== -->
+  <rect x="40" y="234" width="960" height="92" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <text x="60" y="264" class="m" font-size="13" fill="#8A8275">부서별 인원</text>
+
+  <rect x="60" y="282" width="158" height="34" rx="17" fill="#F4EFE8"/>
+  <text x="78" y="304" class="m" font-size="13" fill="#4A443B">간식개발팀 <tspan class="b" fill="#1F1B16">1</tspan></text>
+
+  <rect x="230" y="282" width="150" height="34" rx="17" fill="#F4EFE8"/>
+  <text x="248" y="304" class="m" font-size="13" fill="#4A443B">박스물류팀 <tspan class="b" fill="#1F1B16">1</tspan></text>
+
+  <rect x="392" y="282" width="150" height="34" rx="17" fill="#F4EFE8"/>
+  <text x="410" y="304" class="m" font-size="13" fill="#4A443B">경계경비팀 <tspan class="b" fill="#1F1B16">1</tspan></text>
+
+  <rect x="554" y="282" width="118" height="34" rx="17" fill="#F4EFE8"/>
+  <text x="572" y="304" class="m" font-size="13" fill="#4A443B">냥사팀 <tspan class="b" fill="#1F1B16">1</tspan></text>
+
+  <!-- ===== C. search + filter ===== -->
+  <!-- search input -->
+  <rect x="40" y="350" width="520" height="52" rx="14" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <g transform="translate(64,368)" stroke="#A39B8D" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="7" cy="7" r="6"/>
+    <path d="M11.5 11.5 L16 16"/>
+  </g>
+  <text x="94" y="381" class="t" font-size="14" fill="#A39B8D">이름 · 부서 검색</text>
+
+  <!-- filter tabs -->
+  <rect x="580" y="350" width="60" height="52" rx="14" fill="#1F1B16"/>
+  <text x="610" y="381" class="b" font-size="14" fill="#FFFFFF" text-anchor="middle">전체</text>
+  <rect x="648" y="350" width="76" height="52" rx="14" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <text x="686" y="381" class="m" font-size="14" fill="#6B6459" text-anchor="middle">근무중</text>
+  <rect x="732" y="350" width="76" height="52" rx="14" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <text x="770" y="381" class="m" font-size="14" fill="#6B6459" text-anchor="middle">낮잠중</text>
+  <rect x="816" y="350" width="76" height="52" rx="14" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <text x="854" y="381" class="m" font-size="14" fill="#6B6459" text-anchor="middle">외근중</text>
+
+  <!-- ===== D. employee cards ===== -->
+  <!-- card 1: 김치즈 -->
+  <rect x="40" y="426" width="225" height="232" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <circle cx="152" cy="484" r="32" fill="#F6A623"/>
+  <text x="152" y="492" class="b" font-size="24" fill="#FFFFFF" text-anchor="middle">김</text>
+  <text x="152" y="546" class="b" font-size="18" fill="#1F1B16" text-anchor="middle">김치즈</text>
+  <text x="152" y="570" class="t" font-size="13" fill="#8A8275" text-anchor="middle">과장 · 간식개발팀</text>
+  <rect x="116" y="592" width="72" height="30" rx="15" fill="#E5F4E8"/>
+  <text x="152" y="612" class="b" font-size="13" fill="#2E7D3E" text-anchor="middle">근무중</text>
+
+  <!-- card 2: 박먼지 -->
+  <rect x="285" y="426" width="225" height="232" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <circle cx="397" cy="484" r="32" fill="#8E7CC3"/>
+  <text x="397" y="492" class="b" font-size="24" fill="#FFFFFF" text-anchor="middle">박</text>
+  <text x="397" y="546" class="b" font-size="18" fill="#1F1B16" text-anchor="middle">박먼지</text>
+  <text x="397" y="570" class="t" font-size="13" fill="#8A8275" text-anchor="middle">대리 · 박스물류팀</text>
+  <rect x="361" y="592" width="72" height="30" rx="15" fill="#EFEAFB"/>
+  <text x="397" y="612" class="b" font-size="13" fill="#6B4FBB" text-anchor="middle">낮잠중</text>
+
+  <!-- card 3: 이올리브 (NEW) -->
+  <rect x="530" y="426" width="225" height="232" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <rect x="695" y="442" width="46" height="24" rx="12" fill="#1F1B16"/>
+  <text x="718" y="458" class="b" font-size="11" fill="#FFFFFF" text-anchor="middle">NEW</text>
+  <circle cx="642" cy="484" r="32" fill="#4A9E5C"/>
+  <text x="642" y="492" class="b" font-size="24" fill="#FFFFFF" text-anchor="middle">이</text>
+  <text x="642" y="546" class="b" font-size="18" fill="#1F1B16" text-anchor="middle">이올리브</text>
+  <text x="642" y="570" class="t" font-size="13" fill="#8A8275" text-anchor="middle">사원 · 경계경비팀</text>
+  <rect x="606" y="592" width="72" height="30" rx="15" fill="#FDF0E0"/>
+  <text x="642" y="612" class="b" font-size="13" fill="#B26A00" text-anchor="middle">외근중</text>
+
+  <!-- card 4: 최호두 -->
+  <rect x="775" y="426" width="225" height="232" rx="16" fill="#FFFFFF" stroke="#EFE9E0"/>
+  <circle cx="887" cy="484" r="32" fill="#C0653A"/>
+  <text x="887" y="492" class="b" font-size="24" fill="#FFFFFF" text-anchor="middle">최</text>
+  <text x="887" y="546" class="b" font-size="18" fill="#1F1B16" text-anchor="middle">최호두</text>
+  <text x="887" y="570" class="t" font-size="13" fill="#8A8275" text-anchor="middle">부장 · 냥사팀</text>
+  <rect x="851" y="592" width="72" height="30" rx="15" fill="#E5F4E8"/>
+  <text x="887" y="612" class="b" font-size="13" fill="#2E7D3E" text-anchor="middle">근무중</text>
+</svg>

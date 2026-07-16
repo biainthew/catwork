@@ -1,0 +1,11 @@
+/* 전역 스타일은 자유롭게 재구성 (SCSS 전환 가능) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Pretendard', system-ui, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

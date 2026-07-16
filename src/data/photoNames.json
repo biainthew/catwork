@@ -1,0 +1,10 @@
+[
+  { "id": "cat-1", "name": "김치즈", "color": "bg-yel" },
+  { "id": "cat-2", "name": "박먼지", "color": "bg-pur" },
+  { "id": "cat-3", "name": "이올리브", "color": "bg-green" },
+  { "id": "cat-4", "name": "최호두", "color": "bg-brown" },
+  { "id": "cat-5", "name": "나비", "color": "bg-brown" },
+  { "id": "cat-6", "name": "뚱냥", "color": "bg-green" },
+  { "id": "cat-7", "name": "삼색이", "color": "bg-pur" },
+  { "id": "cat-8", "name": "깜냥", "color": "bg-yel" }
+]

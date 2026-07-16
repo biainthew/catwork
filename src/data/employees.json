@@ -1,0 +1,50 @@
+[
+  {
+    "id": "NYA-001",
+    "name": "김치즈",
+    "position": "과장",
+    "department": "간식개발팀",
+    "status": "working",
+    "joinedYear": 2021,
+    "skills": ["츄르 감별", "품질 검수"],
+    "themeColor": "#F6A623",
+    "isNew": false,
+    "color": "bg-yel"
+  },
+  {
+    "id": "NYA-002",
+    "name": "박먼지",
+    "position": "대리",
+    "department": "박스물류팀",
+    "status": "napping",
+    "joinedYear": 2023,
+    "skills": ["박스 내구도 테스트", "포장 검수"],
+    "themeColor": "#8E7CC3",
+    "isNew": false,
+    "color": "bg-pur"
+  },
+  {
+    "id": "NYA-003",
+    "name": "이올리브",
+    "position": "사원",
+    "department": "경계경비팀",
+    "status": "out",
+    "joinedYear": 2026,
+    "skills": ["창밖 감시"],
+    "themeColor": "#4A9E5C",
+    "isNew": true,
+    "color": "bg-green"
+  },
+  {
+    "id": "NYA-004",
+    "name": "최호두",
+    "position": "부장",
+    "department": "냥사팀",
+    "status": "working",
+    "joinedYear": 2018,
+    "skills": ["무릎 점유", "신입 면접", "직원 그루밍"],
+    "themeColor": "#C0653A",
+    "isNew": false,
+    "color": "bg-brown"
+  }
+]

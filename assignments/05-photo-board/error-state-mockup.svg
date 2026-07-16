@@ -1,0 +1,37 @@
+<svg width="1000" height="360" viewBox="0 0 1000 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font-family: 'Noto Sans KR', sans-serif; font-weight: 700; }
+    .sub   { font-family: 'Noto Sans KR', sans-serif; font-weight: 400; }
+    .btn   { font-family: 'Noto Sans KR', sans-serif; font-weight: 700; }
+    .cap   { font-family: 'Noto Sans KR', sans-serif; font-weight: 700; }
+  </style>
+
+  <!-- page background (beige) -->
+  <rect x="0" y="0" width="1000" height="360" rx="24" fill="#F4EFE8"/>
+
+  <!-- caption -->
+  <text x="40" y="34" class="cap" font-size="15" fill="#6B6459">③ 에러 (다시 시도)</text>
+
+  <!-- white error box -->
+  <rect x="40" y="52" width="920" height="272" rx="16" fill="#FFFFFF" stroke="#EFE9E0" stroke-width="1"/>
+
+  <!-- warning icon circle -->
+  <circle cx="500" cy="128" r="28" fill="#FDF0E0"/>
+  <g transform="translate(487,115)" stroke="#B26A00" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13 4 3.5 21h19L13 4z"/>
+    <path d="M13 11v4"/>
+    <path d="M13 18h.01"/>
+  </g>
+
+  <!-- title -->
+  <text x="500" y="196" class="title" font-size="18" fill="#6B6459" text-anchor="middle">사진을 불러오지 못했어요</text>
+  <!-- subtitle -->
+  <text x="500" y="222" class="sub" font-size="14" fill="#A39B8D" text-anchor="middle">네트워크 상태를 확인하고 다시 시도해 주세요</text>
+
+  <!-- retry button -->
+  <rect x="428" y="250" width="144" height="46" rx="23" fill="#1F1B16"/>
+  <g transform="translate(452,265)" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 8a5.5 5.5 0 1 1-1.6-3.9M15 2v3.5h-3.5"/>
+  </g>
+  <text x="512" y="279" class="btn" font-size="14" fill="#FFFFFF" text-anchor="middle">다시 시도</text>
+</svg>
